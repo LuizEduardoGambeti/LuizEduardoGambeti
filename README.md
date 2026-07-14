@@ -8,9 +8,9 @@
 <p>
   Olá 👋, me chamo Luiz Eduardo e sou desenvolvedor de software Júnior.
 
-  - 🌱 Eu me formei em 2024 em sistemas de informação na FIAP <img align="center" alt="html5" src="https://img.shields.io/badge/Edx-193A3E?style=for-the-badge&logo=edx&logoColor=white" />
+  - 🌱 Eu me formei em 2024 em sistemas de informação na FIAP
 
-  - 🔭 Estou procurando por uma oportunidade de desenvolvedor Junior, sempre fui uma pessoa muito esforçada e adoraria ter a oportunidade de progredir na minha carreira como desenvolvedor de software.
+  - 🔭 Atualmente estou focado em desenvolvimento backend com Java e Spring Boot, buscando minha primeira oportunidade profissional como Desenvolvedor Java júnior.
 </p>
 
 <!-- Dropdown -->
@@ -21,6 +21,12 @@
 
   - ⚡ Gosto bastante de ler livros principalmente de fantasia, más livros de criticas sociais me interessam muito, costumo ouvir música no meu dia-dia e as vezes toco em algumas festas como DJ. Acredito que vale mencionar que desde pequeno joguei muito RPG de mesa e isso me ajuda muito a contribuir com mais criatividade e improviso, são habilidades que desenvolvi com o RPG e que me ajudaram muito durante minha carreira até agora. 
 </details>
+
+<p align="left">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31vfapa2cdyay6xhgyrdnwgcy7ve&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=bf2dd2&bar_color_cover=false">
+  </a>
+</p>
 
 <!-- Links -->
 ![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
