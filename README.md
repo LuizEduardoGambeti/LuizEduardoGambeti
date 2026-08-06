@@ -6,7 +6,7 @@
 
 <!-- Presentation -->
 <p>
-  Olá 👋, me chamo Luiz Eduardo e sou desenvolvedor de software Júnior.
+  Olá 👋, me chamo Luiz Eduardo e sou desenvolvedor de software.
 
   - 🌱 Eu me formei em 2024 em sistemas de informação na FIAP
 
@@ -17,9 +17,9 @@
 <details>
   <summary>👨‍💻 Mais sobre mim</summary>
 
-  - 💬 Tenho 24 anos de idade e atualmente moro em São Paulo capital. Trabalho em um banco e atuo com node.js, angularCli, Java e mySql, entretanto no meu portifolio encontrarão projetos em que trabalhei com docker e arquitetura limpa. Em alguns momentos ajudo minha familia criando alguns projetos que possam facilitar e ajudar em alguma tarefa manual que possa ser automatizada ou otimizada.
+  - 💬 Tenho 24 anos de idade e atualmente moro em São Paulo capital. Trabalho em um banco e atuo com node.js, angularCli, Java e mySql, no meu portifolio encontrarão projetos em que trabalhei com docker e arquitetura limpa. Em alguns momentos ajudo minha familia criando alguns projetos que possam facilitar e ajudar em alguma tarefa manual que possa ser automatizada ou otimizada.
 
-  - ⚡ Gosto bastante de ler livros principalmente de fantasia, más livros de criticas sociais me interessam muito, costumo ouvir música no meu dia-dia e as vezes toco em algumas festas como DJ. Acredito que vale mencionar que desde pequeno joguei muito RPG de mesa e isso me ajuda muito a contribuir com mais criatividade e improviso, são habilidades que desenvolvi com o RPG e que me ajudaram muito durante minha carreira até agora. 
+  - ⚡ Gosto bastante de ler livros principalmente de fantasia, más livros de criticas sociais me interessam muito, costumo ouvir música no meu dia-dia e as vezes toco em algumas festas como DJ. Acredito que vale mencionar que desde pequeno jogo RPG de mesa e isso me ajuda muito a contribuir com mais criatividade e improviso, são habilidades que desenvolvi com o RPG e que me ajudaram muito durante minha carreira até agora. 
 </details>
 
 <p align="left">
